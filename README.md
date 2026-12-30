@@ -7,6 +7,9 @@ baseline - so the two approaches can be compared on the same data.
 * **Music genre classification** on GTZAN: jazz, rock and classical.
 * **Speech emotion recognition** on RAVDESS: angry, sad, happy and neutral.
 
+**What it does not handle:** more than three genres or four emotions, overlapping speakers, and
+music whose vocals pull the spectrum away from the instruments.
+
 The whole thing lives in one notebook: `notebooks/audio-classification.ipynb`.
 
 ## Results recorded in the notebook
